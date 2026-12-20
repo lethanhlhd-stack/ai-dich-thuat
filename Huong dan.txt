@@ -1,0 +1,24 @@
+AI DỊCH THUẬT
+
+1. Giải nén cả thư mục. Mở AIDichThuat.exe và giữ thư mục Robo.Data bên cạnh.
+2. Mở Ollama trên Windows và chạy ít nhất một mô hình cục bộ. Nếu đã từng dùng Robo, có thể dùng lại mô hình đã tải. Bấm Kết nối Ollama và chọn mô hình trong app.
+3. Dán văn bản hoặc bấm Mở tệp để chọn TXT, Markdown, DOCX, PDF có lớp chữ hoặc EPUB không DRM. Chọn ngôn ngữ đích và từ điển, rồi bấm Dịch. App dịch lần lượt từng đoạn.
+4. Bấm Lưu TXT để lưu UTF-8 hoặc Sao chép để lấy kết quả. Với tài liệu dài, nút Dừng giữ lại phần đã dịch và đánh dấu bản dịch chưa hoàn tất. Trang PDF ảnh cần OCR trước.
+5. Mở Quản lý từ điển để tra, thêm, sửa hoặc nhập CSV, TSV, TXT và ảnh. Bộ Kỹ thuật gộp Lọc hóa dầu và Công nghệ kỹ thuật. Chọn đúng bộ từ điển trước khi nhập. Với TSV, dùng một cặp mỗi dòng, cột đầu là tiếng Anh, tab, rồi nghĩa tiếng Việt. Có màn hình xem trước để chọn mục cần lưu.
+
+Chương trình dùng bộ từ điển người dùng đã lưu trong Robo trên cùng tài khoản Windows. Bản dịch xuất dạng văn bản thuần. Hình ảnh và bố cục gốc không đi theo bản dịch.
+
+
+ĐỌC TÀI LIỆU
+Bấm Đọc tài liệu, sau đó Mở tệp. Dùng Tìm tiếp để tìm cụm từ trong văn bản. Chế độ đọc không cần Ollama hay Microsoft Office.
+Định dạng đọc: DOCX, XLSX, PPTX, EPUB, MOBI, PRC, AZW, AZW3, AZW4, PDF, TXT, Markdown, CSV, TSV. Một số biến thể Kindle cần Calibre và sách cần không có DRM. KFX chưa được hỗ trợ. Với DOC, XLS hoặc PPT đời cũ, hãy lưu sang định dạng Office mới.
+Trình đọc hiển thị phần văn bản trích xuất, có nhãn theo trang, mục sách, trang tính hoặc slide. PDF ảnh cần OCR trước. Bố cục, ảnh và biểu đồ cần mở bằng ứng dụng xem tệp gốc.
+
+Dùng Build.cmd để biên dịch AIDichThuat.exe từ mã nguồn.
+
+TÙY CHỈNH BẢN DỊCH
+Chọn văn phong Tự nhiên, Kỹ thuật hoặc Trang trọng trước khi dịch.
+Với văn bản dán, bôi đen một đoạn rồi bấm Dịch phần chọn.
+Có thể sửa trực tiếp trong ô Bản dịch rồi sao chép hoặc lưu TXT.
+Bấm Dịch ngược để đưa bản dịch về ô nguồn và đổi ngôn ngữ đích. Bấm Dịch để chạy.
+Bấm Tài liệu tham khảo để nạp tệp và dùng đoạn liên quan làm ngữ cảnh dịch. Nội dung tham khảo được lưu cục bộ.
